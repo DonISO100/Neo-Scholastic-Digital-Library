@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Neo-Scholastic Library</title>
+<meta name="description" content="A curated repository of public-domain works by neo-scholastic theologians and philosophers, c. 1800–1940.">
+<style>
+  /* Hand-coded by a philosophy professor, c. 2008. */
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 13px;
+    color: #000;
+    background: #ffffff;
+    margin: 18px 24px 40px 24px;
+  }
+  #wrap {
+    width: 780px;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0 0 2px 0;
+  }
+  h1 .sub {
+    display: block;
+    font-size: 13px;
+    font-weight: normal;
+    font-style: italic;
+    margin-top: 2px;
+  }
+  h2 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 18px 0 4px 0;
+  }
+  h3 {
+    font-size: 13px;
+    font-weight: bold;
+    margin: 12px 0 2px 0;
+  }
+  h4 {
+    font-size: 13px;
+    font-weight: bold;
+    margin: 10px 0 2px 0;
+  }
+  p { margin: 0 0 10px 0; }
+  a { color: #0000ee; text-decoration: underline; }
+  a:visited { color: #551a8b; }
+  a:active { color: #ff0000; }
+
+  /* Plain navigation */
+  .nav {
+    margin: 4px 0 0 0;
+    font-size: 13px;
+  }
+  .nav a { margin: 0 2px; }
+
+  .updated {
+    font-size: 11px;
+    color: #444;
+    margin: 2px 0 0 0;
+  }
+
+  /* Intro */
+  .intro p { margin-bottom: 8px; }
+
+  /* A–Z index — plain inline links */
+  .azindex {
+    font-size: 13px;
+    margin: 4px 0 10px 0;
+  }
+  .azindex a, .azindex span { margin-right: 3px; }
+  .azindex .disabled { color: #888; }
+
+  /* Catalogue table — old HTML table, plain borders */
+  table.catalogue {
+    border: 1px solid #000;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 4px 0 14px 0;
+    width: 100%;
+  }
+  table.catalogue th {
+    text-align: left;
+    background: #dddddd;
+    border: 1px solid #000;
+    padding: 3px 6px;
+    font-weight: bold;
+  }
+  table.catalogue td {
+    border: 1px solid #888;
+    padding: 3px 6px;
+    vertical-align: top;
+  }
+  table.catalogue td.dates,
+  table.catalogue td.works,
+  table.catalogue th.works {
+    white-space: nowrap;
+  }
+  .letterhead td {
+    background: #eeeeee;
+    font-weight: bold;
+    padding: 2px 6px;
+    border: 1px solid #888;
+  }
+
+  /* Author detail box — crude, just a bordered div */
+  .detail {
+    border: 1px solid #000;
+    background: #ffffff;
+    padding: 8px 10px;
+    margin: 8px 0 14px 0;
+  }
+  .detail .close {
+    float: right;
+    font-size: 12px;
+  }
+  .detail h3 {
+    margin: 0 0 2px 0;
+    font-size: 14px;
+  }
+  .detail .meta {
+    font-size: 12px;
+    font-style: italic;
+    margin-bottom: 6px;
+  }
+  .detail ul { margin: 2px 0 6px 22px; padding: 0; }
+  .detail ul li { margin-bottom: 2px; }
+  .verified {
+    font-size: 11px;
+    color: #006400;
+    margin-left: 4px;
+  }
+  .unverified {
+    font-size: 11px;
+    color: #993300;
+    margin-left: 4px;
+  }
+
+  /* Crude note box */
+  .note {
+    border: 1px solid #888;
+    background: #ffffff;
+    padding: 5px 8px;
+    margin: 10px 0;
+    font-size: 12px;
+  }
+
+  .foot {
+    margin-top: 28px;
+    font-size: 11px;
+    color: #333;
+  }
+
+  .clear { clear: both; }
+</style>
+</head>
+<body>
+<div id="wrap">
+
+  <h1>The Neo-Scholastic Digital Library
+  </h1>
+
+  <hr noshade size="1">
+
+  <div class="nav">
+    [ <a href="#home">Home</a> ]
+    [ <a href="#authors">Authors</a> ]
+    [ <a href="#about">About</a> ]
+  </div>
+  <div class="updated">Last updated: May 2026.</div>
+
+  <hr noshade size="1">
+
+  <a name="home"></a>
+  <div class="intro">
+    <p>This site collects verified links to digitized public-domain editions of works
+    by Catholic theologians and philosophers associated with the neo-scholastic
+    revival of the nineteenth and earlier twentieth centuries. The chronological
+    scope extends, in practice, from the Roman and German precursors of the
+    revival in the 1830s and 1840s, through the period inaugurated by Leo XIII's
+    encyclical <i>Aeterni Patris</i> (1879), to the generation of authors trained
+    immediately before the Second World War. The catalogue is restricted to
+    editions in the public domain. The list is selective rather than exhaustive.
+    Many minor authors of the period are omitted, and several major ones are
+    represented at present only by a portion of their published output.
+    Corrections and additional links are welcomed by correspondence.</p>
+  </div>
+
+  <a name="authors"></a>
+  <h2>Author Catalogue</h2>
+
+  <p style="font-size:12px;">
+    Twelve authors presently catalogued. Click an author's name for a brief bibliographic note and links to digitized editions. Index by surname:
+  </p>
+
+  <div id="azindex" class="azindex"></div>
+
+  <div id="detail-mount"></div>
+
+  <table class="catalogue" id="catalogue"></table>
+
+  <hr noshade size="1">
+
+  <a name="about"></a>
+  <h2>About this Site</h2>
+  <p>
+    These pages are maintained as resource. They reproduce
+    no copyrighted material; all texts to which links are provided are hosted
+    by external repositories, chiefly the <a href="#">Internet Archive</a>,
+    <a href="#">Google Books</a>, the <a href="#">Bibliothèque nationale de
+    France (Gallica)</a>, the <a href="#">Bayerische Staatsbibliothek</a>, and
+    the <a href="#">HathiTrust Digital Library</a>, under the terms of those
+    repositories. The site is not affiliated with any religious order,
+    university, or publisher. The compiler bears sole responsibility for errors
+    of attribution or transcription, which may be reported by electronic mail.
+  </p>
+
+  <div class="note">
+    <b>A note on editions.</b> Where multiple editions of a work survive, the
+    edition cited is, in general, the last to appear in the author's lifetime,
+    or the standard edition where one exists. Translations are listed
+    only when the original Latin or vernacular text is also available; the
+    translations themselves are not assessed.
+  </div>
+
+  <hr noshade size="1">
+
+  <div class="foot">
+    Maintained by the compiler. No commercial use. Corrections by electronic mail.
+  </div>
+
+</div>
+
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="data.js"></script>
+<script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
